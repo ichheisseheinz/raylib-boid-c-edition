@@ -1,0 +1,1 @@
+gcc src/*.c -o out\main -I include\ -L lib\ -lraylib -lopengl32 -lgdi32 -lwinmm; out\main.exe
